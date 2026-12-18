@@ -27,6 +27,7 @@ body {
 .homepage {
   max-width: 53rem;
   margin-inline: auto;
+  overflow-wrap: anywhere;
 }
 
 .profile {
@@ -37,35 +38,32 @@ body {
 }
 
 .profile-content {
+  min-width: 0;
   container-type: inline-size;
 }
 
 .profile h1 {
-  display: flex;
-  align-items: baseline;
-  gap: 0.22em;
   margin: 0 0 0.8rem;
-  font: 400 min(5.4vw, 3.5rem) / 1.12 var(--font-heading);
-  font-size: min(12cqi, 3.5rem);
+  font: 400 clamp(1.75rem, 5.4vw, 3.5rem) / 1.12 var(--font-heading);
+  font-size: clamp(1.75rem, 12cqi, 3.5rem);
   letter-spacing: -0.055em;
-  white-space: nowrap;
 }
 
-.chinese-name {
-  color: var(--color-muted);
-  font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
-  font-size: 0.42em;
-  letter-spacing: 0;
+.details a {
+  color: inherit;
+  text-decoration-color: var(--color-muted);
+  text-underline-offset: 0.2em;
+}
+
+.details a:hover,
+.details a:focus-visible {
+  color: #175993;
 }
 
 .affiliation {
   margin: 0;
   font-weight: 600;
   line-height: 1.5;
-}
-
-.university {
-  white-space: nowrap;
 }
 
 .study-period {
@@ -104,6 +102,7 @@ body {
 
 .portrait {
   display: block;
+  max-width: 100%;
   width: clamp(9rem, 20vw, 12rem);
   height: auto;
   border-radius: 0.625rem;

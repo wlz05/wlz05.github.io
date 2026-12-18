@@ -4,9 +4,9 @@ My academic profile, research interests, and papers. [Visit my homepage](https:/
 
 ## Files
 
-- `index.html` contains the page content and structure.
-- `style.css` defines the layout, typography, and responsive styles.
-- `assets/portrait.jpg` is my profile photo.
+- [index.html](index.html) contains the profile, contact links and publications.
+- [style.css](style.css) defines the layout, typography and responsive styles.
+- [portrait.jpg](assets/portrait.jpg) is my profile photo.
 
 ## Local preview
 
