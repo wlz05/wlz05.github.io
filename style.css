@@ -49,6 +49,14 @@ body {
   letter-spacing: -0.055em;
 }
 
+.chinese-name {
+  color: var(--color-muted);
+  font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+  font-size: 0.42em;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
 .details a {
   color: inherit;
   text-decoration-color: var(--color-muted);
